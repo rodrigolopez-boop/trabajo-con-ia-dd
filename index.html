@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>#003 Interactive Dev Card Prototype</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./ccs/style.css">
+</head>
+<body>
+    <div id="particles-js"></div>
+    <div class="notification-container" id="notification-container"></div>
+    
+    <div class="glassmorphic-container">
+        <div class="profile-card">
+            <div class="profile-header">
+                <div class="profile-picture-container">
+                    <img src="./img/fotografia.enc" alt="Profile Picture Day" class="profile-picture" id="profile-picture-day">
+                    <img src="https://i.imgur.com/HWJaelR.png" alt="Profile Picture Night" class="profile-picture hidden" id="profile-picture-night">
+                    <div class="profile-status"></div>
+                </div>
+                <div class="profile-info">
+                    <h2 class="username">rodrigo lopez</h2>
+                    <p class="user-bio">Full Stack Developer</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="stats">
+                <div class="stat">
+                    <div class="stat-value">42</div>
+                    <div class="stat-label">Projects</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">128k</div>
+                    <div class="stat-label">Followers</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">1</div>
+                    <div class="stat-label">Following</div>
+                </div>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#" class="nav-link active" data-section="home"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#" class="nav-link" data-section="profile"><i class="fas fa-user"></i> Profile</a></li>
+                <li><a href="#" class="nav-link" data-section="settings"><i class="fas fa-cog"></i> Settings</a></li>
+                <li><a href="#" class="nav-link" data-section="logout"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+            </ul>
+            
+            <div class="content-sections">
+                <div class="content-section active" id="home-section">
+                    <div class="skills">
+                        <h3>Skills</h3>
+                        <div class="skill">
+                            <div class="skill-name">
+                                <span>HTML</span>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-name">
+                                <span>CSS</span>
+                                <span class="skill-percent">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-name">
+                                <span>JavaScript</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-name">
+                                <span>React</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-name">
+                                <span>Node.js</span>
+                                <span class="skill-percent">70%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-level" data-level="70"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="recent-activity">
+                        <h3>Recent Activity</h3>
+                        <div class="activity-item">
+                            <i class="fas fa-code"></i>
+                            <div class="activity-content">
+                                <p>Creater Project "MindLink"</p>
+                                <span class="activity-time">5 Years Ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <i class="fas fa-users"></i>
+                            <div class="activity-content">
+                                <p>Joined "MDLINK Hackaton" group</p>
+                                <span class="activity-time">1222 days ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="content-section" id="profile-section">
+                    <div class="profile-details">
+                        <h3>Profile Details</h3>
+                        <div class="detail-item">
+                            <span class="detail-label">Full Name:</span>
+                            <span class="detail-value">Guest 001+</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Email:</span>
+                            <span class="detail-value">Guest.001+@example.com</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Location:</span>
+                            <span class="detail-value">Dubai, EA</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Member Since:</span>
+                            <span class="detail-value">January 2020</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Last Login:</span>
+                            <span class="detail-value">Today, 14:30</span>
+                        </div>
+                    </div>
+                    
+                    <div class="profile-actions">
+                        <button class="btn-secondary"><i class="fas fa-edit"></i> Edit Profile</button>
+                        <button class="btn-secondary"><i class="fas fa-shield-alt"></i> Privacy Settings</button>
+                    </div>
+                </div>
+                <div class="content-section" id="settings-section">
+                    <div class="settings-options">
+                        <h3>Settings</h3>
+                        <div class="setting-option">
+                            <label for="notifications">Notifications</label>
+                            <label class="toggle-switch">
+                                <input type="checkbox" id="notifications" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <div class="setting-option">
+                            <label for="privacy">Private Profile</label>
+                            <label class="toggle-switch">
+                                <input type="checkbox" id="privacy">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <div class="setting-option">
+                            <label for="language">Language</label>
+                            <select id="language">
+                                <option>English</option>
+                                <option>Spanish</option>
+                                <option>French</option>
+                            </select>
+                        </div>
+                        <div class="setting-option">
+                            <label for="theme">Theme</label>
+                            <select id="theme">
+                                <option>Auto</option>
+                                <option>Light</option>
+                                <option>Dark</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="storage-info">
+                        <h4>Storage Usage</h4>
+                        <div class="storage-bar">
+                            <div class="storage-used" style="width: 65%"></div>
+                        </div>
+                        <p class="storage-text">4.2 GB of 6.5 GB used</p>
+                    </div>
+                </div>
+                <div class="content-section" id="logout-section">
+                    <div class="logout-content">
+                        <div class="logout-icon">
+                            <i class="fas fa-sign-out-alt"></i>
+                        </div>
+                        <h3>Logout</h3>
+                        <p>Are you sure you want to logout from your account?</p>
+                        <div class="logout-actions">
+                            <button class="btn-secondary" id="cancel-logout">Cancel</button>
+                            <button class="btn-primary" id="confirm-logout">
+                                <i class="fas fa-sign-out-alt"></i>
+                                <span>Yes, Logout</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="action-buttons">
+                <button id="mode-switch" class="btn-primary">
+                    <i class="fas fa-moon"></i>
+                    <span>Midnight Mode</span>
+                </button>
+                <button id="contact-btn" class="btn-secondary">
+                    <i class="fas fa-paper-plane"></i>
+                    <span>Contact Me</span>
+                </button>
+            </div>
+        </div>
+    </div>
+    <div id="contact-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Contact Me</h2>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+    <script  src="./js/"></script>
+
+  </body>
+  
+</html>
